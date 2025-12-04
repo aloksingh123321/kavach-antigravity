@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pandas
+numpy
+networkx
+joblib
+python-socketio
+scikit-learn
